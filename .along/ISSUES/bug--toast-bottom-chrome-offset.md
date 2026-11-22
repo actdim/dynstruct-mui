@@ -12,6 +12,7 @@ tags: [toast, layout]
 milestone: v2.0.0-along-transition
 blocked_by: []
 related: []
+plan_status: approved
 ---
 
 # Toast bottom offset ignores footer and audio mini-player

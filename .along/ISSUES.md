@@ -5,7 +5,7 @@
 
 ## Backlog
 - [ ] `(bug)` [standalone-missing-peer-devdeps](ISSUES/bug--standalone-missing-peer-devdeps.md)
-- [ ] `(bug)` [toast-bottom-chrome-offset](ISSUES/bug--toast-bottom-chrome-offset.md)
+- [ ] `(bug)` [toast-bottom-chrome-offset](ISSUES/bug--toast-bottom-chrome-offset.md) - plan approved
 - [ ] `(task)` [agent-native-component-registry](ISSUES/task--agent-native-component-registry.md)
 - [ ] `(task)` [docs-static-publish](ISSUES/task--docs-static-publish.md)
 
