@@ -136,7 +136,9 @@ export const useToast = (params: ComponentParams<Struct>): Component<Struct> => 
                     width: 'calc(100% - 32px)',
                     pointerEvents: 'none',
                     top: vertical === 'top' ? 16 : undefined,
-                    bottom: vertical === 'bottom' ? 'calc(16px + var(--toast-bottom-offset, 0px))' : undefined,
+                    // --app-bottom-inset: height of all fixed bottom chrome of the host app (bottom navigation,
+                    // footer, player bars), set by the host. Without it: ui-core --toast-bottom-offset, then 0.
+                    bottom: vertical === 'bottom' ? 'calc(16px + var(--app-bottom-inset, var(--toast-bottom-offset, 0px)))' : undefined,
                     left: horizontal === 'left' ? 16 : horizontal === 'center' ? '50%' : undefined,
                     right: horizontal === 'right' ? 16 : undefined,
                     transform: horizontal === 'center' ? 'translateX(-50%)' : undefined,

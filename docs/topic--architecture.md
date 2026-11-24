@@ -41,6 +41,13 @@ Form validation rules live in the component's def.props (prop({ initialValue, va
 
 See AGENTS.md (Form Fields and Validation) for full usage details.
 
+## Toast bottom inset
+
+Bottom toasts (stack mode, `items`) sit at `calc(16px + var(--app-bottom-inset, var(--toast-bottom-offset, 0px)))`.
+The host app sets `--app-bottom-inset` to the height of all its fixed bottom chrome (bottom navigation,
+footer, player bars). Without it the stack falls back to `--toast-bottom-offset` of `@actdim/ui-core`
+(bottom navigation on the compact tier), then to `0px`. Story: `Controls/Toast` / `AboveFixedBottomBar`.
+
 ## 2. Cross-Links
 - [[INDEX.md]] - Knowledge Base Root
 - [[02-[domain-model](./topic--domain-model.md).md]] - Domain Model & Component Catalog
