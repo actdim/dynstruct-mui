@@ -3,10 +3,11 @@ protocol: along
 protocol_version: "4.8.1"
 slug: toast-bottom-chrome-offset
 type: bug
-status: open
+status: done
+completed: 2026-11-24
 priority: medium
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-11-24
 agent: claude-code
 tags: [toast, layout]
 milestone: v2.0.0-along-transition
@@ -35,6 +36,19 @@ Mempart webapp already computes the full bottom inset as `--app-bottom-chrome` p
 - REQ-3: The variable name MUST be agreed with `@actdim/ui-core` / `@actdim/app-shell` (the shell should own the bottom inset); cross-subproject work needs an issue in each.
 
 ## Acceptance Criteria
-- [ ] Toast reads the shared inset variable with a fallback
-- [ ] Storybook story shows a toast above a fixed bottom bar
-- [ ] Automated tests passing
+- [x] Toast reads the shared inset variable with a fallback
+- [x] Storybook story shows a toast above a fixed bottom bar
+- [x] Automated tests passing
+
+## Notes
+- Step 0.3 baseline: `python .along/scripts/test.py` passed (2 files, 5 tests); `eslint src/Toast.tsx` reported 0 errors, 2 warnings.
+- Only stack mode (`items`) reads `--app-bottom-inset` / `--toast-bottom-offset`; single-toast mode renders `MuiSnackbar` with MUI positioning and was left unchanged.
+
+## Verification
+- `pnpm exec vitest --config=vitest.node.config.ts --no-cache tests/toastInset.test.ts`: 2 passed.
+- `pnpm run typecheck`: passed (0 errors).
+- `python .along/scripts/test.py`: passed (3 files, 7 tests; +2 new tests).
+- `pnpm exec eslint src/Toast.tsx src/_stories/Toast.stories.tsx tests/toastInset.test.ts`: 0 errors, 2 warnings (0 in new files, 2 pre-existing in `Toast.tsx`).
+- Storybook (`http://localhost:6006`):
+  - `controls-toast--above-fixed-bottom-bar`: `{"alerts":2,"lowestToastBottom":720,"barTop":736,"ok":true}` (16px above the 64px fixed bottom bar). Screenshot: `C:/Users/Admin/.gemini/antigravity/brain/64d30456-ac25-4dd3-bf62-8d7dbd931afd/browser_evidence/c77972b9-90f6-4811-ad76-4d588347627d/final_step_6.png` (and `C:/Users/Admin/.gemini/antigravity/brain/c77972b9-90f6-4811-ad76-4d588347627d/browser_sandbox/screenshots/step_2_shot_1.png`).
+  - `controls-toast--default`: `{"alerts":2,"lowestToastBottom":784,"innerHeight":800,"bottomGap":16}`.
