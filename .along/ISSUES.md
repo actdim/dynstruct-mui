@@ -4,9 +4,9 @@
 <!-- No active issues -->
 
 ## Backlog
+- [ ] `(task)` [docs-static-publish](ISSUES/task--docs-static-publish.md)
 - [ ] `(bug)` [standalone-missing-peer-devdeps](ISSUES/bug--standalone-missing-peer-devdeps.md)
 - [ ] `(task)` [agent-native-component-registry](ISSUES/task--agent-native-component-registry.md)
-- [ ] `(task)` [docs-static-publish](ISSUES/task--docs-static-publish.md)
 
 ## Done (recent)
 - [x] `(bug)` [toast-bottom-chrome-offset](ISSUES/done/bug--toast-bottom-chrome-offset.md)
