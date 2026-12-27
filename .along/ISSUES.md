@@ -9,9 +9,9 @@
 - [ ] `(task)` [agent-native-component-registry](ISSUES/task--agent-native-component-registry.md)
 
 ## Done (recent)
-- [x] `(bug)` [toast-bottom-chrome-offset](ISSUES/done/bug--toast-bottom-chrome-offset.md)
-- [x] `(bug)` [contactform-story-lint](ISSUES/done/bug--contactform-story-lint.md)
-- [x] `(task)` [adopt-dev-config](ISSUES/done/task--adopt-dev-config.md)
-- [x] `(feat)` [field-validation-binding](ISSUES/done/feat--field-validation-binding.md)
-- [x] `(task)` [dialog-subtitle-token](ISSUES/done/task--dialog-subtitle-token.md)
+- [x] `(bug)` [toast-bottom-chrome-offset](ISSUES/done/2026/11/bug--toast-bottom-chrome-offset.md)
+- [x] `(bug)` [contactform-story-lint](ISSUES/done/2026/11/bug--contactform-story-lint.md)
+- [x] `(task)` [adopt-dev-config](ISSUES/done/2026/11/task--adopt-dev-config.md)
+- [x] `(feat)` [field-validation-binding](ISSUES/done/2026/11/feat--field-validation-binding.md)
+- [x] `(task)` [dialog-subtitle-token](ISSUES/done/2026/11/task--dialog-subtitle-token.md)
 <!-- 17 older completed issue(s) archived in .along/ISSUES/done/ -->
